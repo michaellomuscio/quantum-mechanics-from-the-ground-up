@@ -95,6 +95,7 @@
       h('div', { class: 'stats' },
         statEl(st.lessons, st.lessons === 1 ? 'Lesson' : 'Lessons'), statEl(Math.round(st.minutes), Math.round(st.minutes) === 1 ? 'Minute of lecture' : 'Minutes of lecture'), statEl(st.sims, st.sims === 1 ? 'Simulation' : 'Simulations'), statEl(st.problems, st.problems === 1 ? 'Problem' : 'Problems')));
     wrap.appendChild(h('section', { class: 'hero' }, heroText, figure));
+    if (COURSE.experiment) wrap.appendChild(h('section', { class: 'made-note', 'aria-label': 'How this course was made' }, h('div', { class: 'eyebrow accent', text: 'How this course was made' }), h('p', { text: COURSE.experiment })));
     heroAnimation(figure);
 
     const pf = progressFrac();

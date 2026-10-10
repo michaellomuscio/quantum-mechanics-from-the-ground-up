@@ -490,3 +490,7 @@ footer.site p { margin: 0; font-size: 13px; color: var(--fg-2); max-width: 560px
 
 /* AI disclaimer bar, above the site header on every page */
 .ai-note { background: var(--fg); color: var(--bg); font-size: 13px; line-height: 1.4; text-align: center; padding: 7px 16px; }
+
+/* home page: how the course was made */
+.made-note { border: 1px solid var(--border); border-radius: 12px; background: var(--surface); padding: 18px 22px; margin-bottom: clamp(24px, 4vw, 40px); max-width: 860px; }
+.made-note p { margin: 8px 0 0; color: var(--fg-2); line-height: 1.6; }

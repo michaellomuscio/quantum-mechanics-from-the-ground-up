@@ -8,6 +8,20 @@ An interactive, narrated introductory course in quantum mechanics for people who
 
 It runs in any modern browser, on a computer or a phone, with nothing to install. Your progress is saved in your own browser.
 
+## About this project
+
+This course is an experiment to see whether [Claude Code](https://claude.com/claude-code), Anthropic's AI coding tool, could build an entire course from scratch. In October 2026 it wrote everything in this repository except the third-party libraries and typefaces: the syllabus, the 119 lessons and their narration scripts, the simulations, the worked examples and problem sets, the lecture player and website, and the tools that check, narrate, and build the course.
+
+How it was built:
+
+- A person set the goals (a complete course for someone who knows calculus, slow and step by step, with narration and simulations) and gave feedback on a pilot lesson.
+- Claude Code wrote the course one unit at a time, each unit following the approved pilot.
+- A separate AI reviewer then read every unit as a learner (looking for skipped steps), as an expert (looking for mistakes), and for originality (replacing problems too close to well-known textbook exercises).
+- Automated checks ran on every lesson: structure, narration, math typesetting, the timing of every reveal against the narration, answer checking in a headless browser, and speech recognition on the recorded narration.
+- The narration was recorded locally with the Kokoro text-to-speech model.
+
+No human expert has checked the content, which is why every page carries the disclaimer above.
+
 ## What is inside
 
 119 lessons, about 16½ hours of narrated lectures:
