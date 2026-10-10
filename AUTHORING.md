@@ -86,7 +86,7 @@ Length and pacing:
 - Beat 0 is a `title` scene: `{ type: 'title', kicker: 'Unit 4 · Lesson 3', title: '...', sub: '...' }`.
 - End with a recap (`bullets`) beat that names the 3 main takeaways.
 - Include at least one `ask` (pause and predict) per lesson where a real prediction is possible. The question should be answerable from what was just shown and should catch a common misconception.
-- Use variety: a lecture made only of equations is a failure. Aim for roughly a third equation work, a third dynamic pictures (plots, canvas animations, live simulations), and the rest cards, bullets, and statements. **Prefer motion**: animate a parameter, sweep a curve, evolve a wave function in time. The course owner explicitly asked for dynamic content and neat graphics.
+- Use variety: a lecture made only of equations is a failure. Aim for roughly a third equation work, a third dynamic pictures (plots, canvas animations, live simulations), and the rest cards, bullets, and statements. **Prefer motion**: animate a parameter, sweep a curve, evolve a wave function in time. Dynamic content and clear, attractive graphics are a priority.
 
 ### Narration rules (it is read by a text-to-speech voice)
 
