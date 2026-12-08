@@ -22,6 +22,8 @@ How it was built:
 
 No human expert has checked the content, which is why every page carries the disclaimer above.
 
+This course is a project of Lomuscio Labs LLC. The [disclaimer and terms of use](https://michaellomuscio.github.io/quantum-mechanics-from-the-ground-up/#terms) are on the course site.
+
 ## What is inside
 
 119 lessons, about 16½ hours of narrated lectures:
@@ -62,7 +64,7 @@ Narration is rendered locally with the Kokoro-82M text-to-speech model (Apache 2
 
 ## Credits and licenses
 
-- Course content: no license has been chosen yet, so all rights are reserved.
+- Course content: © 2026 Lomuscio Labs LLC. No license has been chosen yet, so all rights are reserved.
 - Math typesetting: [KaTeX](https://katex.org), MIT License (`vendor/katex/LICENSE`).
 - Typefaces: Bebas Neue, Urbanist, Figtree, and IBM Plex Mono, SIL Open Font License 1.1 (`vendor/fonts/licenses/`).
 - Narration voice: [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M), Apache 2.0.

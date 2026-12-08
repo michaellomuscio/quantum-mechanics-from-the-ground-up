@@ -48,7 +48,9 @@
     const note = COURSE.disclaimer ? h('div', { class: 'ai-note', role: 'note', text: COURSE.disclaimer }) : null;
     const main = h('main', { id: 'main', tabindex: '-1' });
     const foot = h('footer', { class: 'site' }, h('div', { class: 'wrap' },
-      h('p', { html: 'Original course material, written for this course' + (COURSE.disclaimer ? ' by AI. It may contain errors' : '') + '. <a class="ll-link" href="#about">About and credits</a>.' })));
+      h('p', { html: 'Original course material, written for this course' + (COURSE.disclaimer ? ' by AI. It may contain errors' : '') + '. <a class="ll-link" href="#about">About and credits</a>.' }),
+      // the owner's legal line: plain words, no logo (courseInfo.legal, courseInfo.copyright; the text of the terms is QM.termsText)
+      COURSE.legal ? h('p', { class: 'legal' }, COURSE.legal + ' ', QM.termsText ? h('a', { class: 'll-link', href: '#terms', text: 'Disclaimer and terms of use' }) : null, QM.termsText ? '. ' : '', COURSE.copyright ? h('span', { style: { whiteSpace: 'nowrap' }, text: COURSE.copyright + '.' }) : null) : null));
     if (note) app.append(note);
     app.append(top, main, foot);
     return main;
@@ -68,6 +70,7 @@
       else if (raw === 'formulas') { page = 'formulas'; renderFormulas(main); }
       else if (raw === 'glossary') { page = 'glossary'; renderGlossary(main); }
       else if (raw === 'about') { page = 'about'; renderAbout(main); }
+      else if (raw === 'terms' && QM.termsText) { page = 'terms'; renderTerms(main); }
       else renderHome(main);
     } catch (e) {
       QM.reportError('route:' + raw, e);
@@ -335,6 +338,15 @@
     wrap.appendChild(h('header', { class: 'lesson-head' }, h('div', { class: 'eyebrow accent', text: 'Reference' }), h('h1', { text: 'Glossary' }), h('p', { class: 'lede', text: all.length + ' terms defined across the course.' }), box));
     wrap.appendChild(list);
     draw();
+    main.appendChild(wrap);
+  }
+
+  // ---------- terms ----------
+  function renderTerms(main) {
+    const wrap = h('div', { class: 'wrap' });
+    wrap.appendChild(h('header', { class: 'lesson-head' }, h('div', { class: 'eyebrow accent', text: 'The fine print' }), h('h1', { text: 'Disclaimer and terms of use' }),
+      COURSE.termsUpdated ? h('p', { class: 'muted', style: { margin: '0', fontSize: '14px' }, text: 'Last updated ' + COURSE.termsUpdated }) : null));
+    wrap.appendChild(h('div', { class: 'prose', style: { paddingBottom: '48px' }, html: QM.md(QM.termsText) }));
     main.appendChild(wrap);
   }
 
